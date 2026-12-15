@@ -89,8 +89,8 @@ BigVal (*algorismeComparat2)(int n, unordered_map<int, BigVal>& memo) = fibMemoi
 //////  Noms algorismes a comparar
 //
 
-string nomAlg1 = "Memoització";
-string nomAlg2 = "Duplicació Ràpida";
+string nomAlg1 = "Duplicació Ràpida";
+string nomAlg2 = "Memoització";
 
 
 
